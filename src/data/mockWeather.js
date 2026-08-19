@@ -1,0 +1,145 @@
+/**
+ * Mock Weather Conditions & Hourly Forecasts
+ * Data simulates live weather readings and 24-hour microclimate forecasts.
+ */
+
+export const mockWeather = {
+  'marina-beach': {
+    temperatureC: 31,
+    feelsLikeC: 35,
+    condition: 'Partly Cloudy',
+    conditionIcon: 'SunCloud',
+    humidity: 74,
+    uvIndex: 7, // High
+    uvLabel: 'High (Protection Required)',
+    visibilityKm: 9.5,
+    pressureHpa: 1010,
+    precipitationChance: 15,
+    airQualityIndex: 48, // Good
+    airQualityLabel: 'Good (Clean Sea Breeze)',
+    lastUpdated: '10 mins ago',
+    hourly: [
+      { time: '06:00', temp: 27, uv: 1, rain: 5, cond: 'Clear' },
+      { time: '09:00', temp: 29, uv: 4, rain: 5, cond: 'Sunny' },
+      { time: '12:00', temp: 32, uv: 8, rain: 10, cond: 'Partly Cloudy' },
+      { time: '15:00', temp: 31, uv: 6, rain: 15, cond: 'Partly Cloudy' },
+      { time: '18:00', temp: 29, uv: 1, rain: 10, cond: 'Clear' },
+      { time: '21:00', temp: 28, uv: 0, rain: 5, cond: 'Breezy' },
+    ]
+  },
+  'elliots-beach': {
+    temperatureC: 30,
+    feelsLikeC: 33,
+    condition: 'Sunny',
+    conditionIcon: 'Sun',
+    humidity: 68,
+    uvIndex: 6,
+    uvLabel: 'Moderate to High',
+    visibilityKm: 10.0,
+    pressureHpa: 1012,
+    precipitationChance: 5,
+    airQualityIndex: 35,
+    airQualityLabel: 'Excellent',
+    lastUpdated: '5 mins ago',
+    hourly: [
+      { time: '06:00', temp: 26, uv: 1, rain: 0, cond: 'Sunny' },
+      { time: '09:00', temp: 28, uv: 5, rain: 0, cond: 'Sunny' },
+      { time: '12:00', temp: 31, uv: 7, rain: 5, cond: 'Sunny' },
+      { time: '15:00', temp: 30, uv: 5, rain: 5, cond: 'Partly Cloudy' },
+      { time: '18:00', temp: 28, uv: 0, rain: 0, cond: 'Clear' },
+      { time: '21:00', temp: 27, uv: 0, rain: 0, cond: 'Clear' },
+    ]
+  },
+  'kovalam-beach': {
+    temperatureC: 29,
+    feelsLikeC: 32,
+    condition: 'Breezy & Sunny',
+    conditionIcon: 'Wind',
+    humidity: 70,
+    uvIndex: 8,
+    uvLabel: 'Very High',
+    visibilityKm: 10.0,
+    pressureHpa: 1011,
+    precipitationChance: 10,
+    airQualityIndex: 28,
+    airQualityLabel: 'Pristine Coastal Air',
+    lastUpdated: '12 mins ago',
+    hourly: [
+      { time: '06:00', temp: 25, uv: 2, rain: 0, cond: 'Clear' },
+      { time: '09:00', temp: 28, uv: 6, rain: 0, cond: 'Sunny' },
+      { time: '12:00', temp: 30, uv: 9, rain: 10, cond: 'Sunny' },
+      { time: '15:00', temp: 29, uv: 7, rain: 10, cond: 'Breezy' },
+      { time: '18:00', temp: 27, uv: 1, rain: 0, cond: 'Clear' },
+      { time: '21:00', temp: 26, uv: 0, rain: 0, cond: 'Clear' },
+    ]
+  },
+  'besant-nagar-south': {
+    temperatureC: 30,
+    feelsLikeC: 34,
+    condition: 'Sunny',
+    conditionIcon: 'Sun',
+    humidity: 71,
+    uvIndex: 6,
+    uvLabel: 'Moderate',
+    visibilityKm: 10.0,
+    pressureHpa: 1011,
+    precipitationChance: 5,
+    airQualityIndex: 38,
+    airQualityLabel: 'Good',
+    lastUpdated: '8 mins ago',
+    hourly: [
+      { time: '06:00', temp: 26, uv: 1, rain: 0, cond: 'Clear' },
+      { time: '09:00', temp: 28, uv: 5, rain: 0, cond: 'Sunny' },
+      { time: '12:00', temp: 31, uv: 7, rain: 5, cond: 'Sunny' },
+      { time: '15:00', temp: 30, uv: 5, rain: 5, cond: 'Sunny' },
+      { time: '18:00', temp: 28, uv: 0, rain: 0, cond: 'Clear' },
+      { time: '21:00', temp: 27, uv: 0, rain: 0, cond: 'Clear' },
+    ]
+  },
+  'mahabalipuram-beach': {
+    temperatureC: 32,
+    feelsLikeC: 37,
+    condition: 'Hot & Humid',
+    conditionIcon: 'Sun',
+    humidity: 76,
+    uvIndex: 9,
+    uvLabel: 'Very High',
+    visibilityKm: 8.5,
+    pressureHpa: 1009,
+    precipitationChance: 25,
+    airQualityIndex: 42,
+    airQualityLabel: 'Good',
+    lastUpdated: '15 mins ago',
+    hourly: [
+      { time: '06:00', temp: 27, uv: 2, rain: 5, cond: 'Clear' },
+      { time: '09:00', temp: 30, uv: 7, rain: 10, cond: 'Sunny' },
+      { time: '12:00', temp: 33, uv: 9, rain: 20, cond: 'Hot' },
+      { time: '15:00', temp: 32, uv: 7, rain: 25, cond: 'Passing Cloud' },
+      { time: '18:00', temp: 29, uv: 1, rain: 15, cond: 'Breezy' },
+      { time: '21:00', temp: 28, uv: 0, rain: 10, cond: 'Clear' },
+    ]
+  },
+  'silver-beach': {
+    temperatureC: 29,
+    feelsLikeC: 31,
+    condition: 'Pleasant & Clear',
+    conditionIcon: 'Sun',
+    humidity: 65,
+    uvIndex: 5,
+    uvLabel: 'Moderate',
+    visibilityKm: 10.0,
+    pressureHpa: 1013,
+    precipitationChance: 0,
+    airQualityIndex: 25,
+    airQualityLabel: 'Pristine',
+    lastUpdated: '7 mins ago',
+    hourly: [
+      { time: '06:00', temp: 24, uv: 1, rain: 0, cond: 'Clear' },
+      { time: '09:00', temp: 27, uv: 4, rain: 0, cond: 'Sunny' },
+      { time: '12:00', temp: 30, uv: 6, rain: 0, cond: 'Sunny' },
+      { time: '15:00', temp: 29, uv: 5, rain: 0, cond: 'Pleasant' },
+      { time: '18:00', temp: 27, uv: 0, rain: 0, cond: 'Clear' },
+      { time: '21:00', temp: 25, uv: 0, rain: 0, cond: 'Clear' },
+    ]
+  }
+};

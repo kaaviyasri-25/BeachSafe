@@ -1,0 +1,138 @@
+/**
+ * Mock Ocean Wave & Hydrographic Conditions
+ */
+
+export const mockWaves = {
+  'marina-beach': {
+    waveHeightM: 1.8,
+    waveHeightFt: 5.9,
+    wavePeriodSec: 9,
+    waveDirection: 'SE',
+    waveDirectionDeg: 135,
+    swellHeightM: 1.4,
+    seaTempC: 28,
+    ripCurrentRisk: 'High', // Low, Moderate, High, Extreme
+    ripCurrentDescription: 'Strong localized undercurrents along south breakwater',
+    surfQuality: 'Choppy & Powerful',
+    hourlyTrend: [
+      { time: '00:00', height: 1.2, period: 8, swell: 1.0 },
+      { time: '03:00', height: 1.4, period: 8, swell: 1.1 },
+      { time: '06:00', height: 1.5, period: 9, swell: 1.2 },
+      { time: '09:00', height: 1.7, period: 9, swell: 1.3 },
+      { time: '12:00', height: 1.8, period: 9, swell: 1.4 },
+      { time: '15:00', height: 1.9, period: 10, swell: 1.5 },
+      { time: '18:00', height: 1.7, period: 9, swell: 1.3 },
+      { time: '21:00', height: 1.5, period: 8, swell: 1.2 },
+    ]
+  },
+  'elliots-beach': {
+    waveHeightM: 0.9,
+    waveHeightFt: 3.0,
+    wavePeriodSec: 11,
+    waveDirection: 'ESE',
+    waveDirectionDeg: 112,
+    swellHeightM: 0.7,
+    seaTempC: 28.5,
+    ripCurrentRisk: 'Low',
+    ripCurrentDescription: 'Gentle shoreward rolling waves; safe for supervised bathing',
+    surfQuality: 'Clean & Easy',
+    hourlyTrend: [
+      { time: '00:00', height: 0.7, period: 10, swell: 0.5 },
+      { time: '03:00', height: 0.8, period: 10, swell: 0.6 },
+      { time: '06:00', height: 0.8, period: 11, swell: 0.6 },
+      { time: '09:00', height: 0.9, period: 11, swell: 0.7 },
+      { time: '12:00', height: 1.0, period: 11, swell: 0.8 },
+      { time: '15:00', height: 0.9, period: 10, swell: 0.7 },
+      { time: '18:00', height: 0.8, period: 10, swell: 0.6 },
+      { time: '21:00', height: 0.7, period: 10, swell: 0.5 },
+    ]
+  },
+  'kovalam-beach': {
+    waveHeightM: 1.5,
+    waveHeightFt: 4.9,
+    wavePeriodSec: 13,
+    waveDirection: 'E',
+    waveDirectionDeg: 90,
+    swellHeightM: 1.3,
+    seaTempC: 29,
+    ripCurrentRisk: 'Moderate',
+    ripCurrentDescription: 'Consistent swell sets in main bay; watch for channel currents',
+    surfQuality: 'Excellent (Clean Point Breaks)',
+    hourlyTrend: [
+      { time: '00:00', height: 1.2, period: 12, swell: 1.0 },
+      { time: '03:00', height: 1.3, period: 12, swell: 1.1 },
+      { time: '06:00', height: 1.5, period: 13, swell: 1.3 },
+      { time: '09:00', height: 1.6, period: 14, swell: 1.4 },
+      { time: '12:00', height: 1.5, period: 13, swell: 1.3 },
+      { time: '15:00', height: 1.4, period: 12, swell: 1.2 },
+      { time: '18:00', height: 1.3, period: 12, swell: 1.1 },
+      { time: '21:00', height: 1.2, period: 11, swell: 1.0 },
+    ]
+  },
+  'besant-nagar-south': {
+    waveHeightM: 0.8,
+    waveHeightFt: 2.6,
+    wavePeriodSec: 10,
+    waveDirection: 'SE',
+    waveDirectionDeg: 130,
+    swellHeightM: 0.6,
+    seaTempC: 28,
+    ripCurrentRisk: 'Low',
+    ripCurrentDescription: 'Mild wave action; safe shallow wading zone',
+    surfQuality: 'Gentle',
+    hourlyTrend: [
+      { time: '00:00', height: 0.6, period: 9, swell: 0.5 },
+      { time: '03:00', height: 0.7, period: 10, swell: 0.5 },
+      { time: '06:00', height: 0.8, period: 10, swell: 0.6 },
+      { time: '09:00', height: 0.8, period: 10, swell: 0.6 },
+      { time: '12:00', height: 0.9, period: 10, swell: 0.7 },
+      { time: '15:00', height: 0.8, period: 10, swell: 0.6 },
+      { time: '18:00', height: 0.7, period: 9, swell: 0.5 },
+      { time: '21:00', height: 0.6, period: 9, swell: 0.5 },
+    ]
+  },
+  'mahabalipuram-beach': {
+    waveHeightM: 2.2,
+    waveHeightFt: 7.2,
+    wavePeriodSec: 8,
+    waveDirection: 'ENE',
+    waveDirectionDeg: 67,
+    swellHeightM: 1.8,
+    seaTempC: 28.2,
+    ripCurrentRisk: 'High',
+    ripCurrentDescription: 'Heavy shore dump and rocky underwater shelf hazards',
+    surfQuality: 'Rough & Demanding',
+    hourlyTrend: [
+      { time: '00:00', height: 1.6, period: 7, swell: 1.3 },
+      { time: '03:00', height: 1.8, period: 8, swell: 1.5 },
+      { time: '06:00', height: 2.0, period: 8, swell: 1.7 },
+      { time: '09:00', height: 2.2, period: 8, swell: 1.8 },
+      { time: '12:00', height: 2.3, period: 9, swell: 1.9 },
+      { time: '15:00', height: 2.1, period: 8, swell: 1.7 },
+      { time: '18:00', height: 1.9, period: 8, swell: 1.5 },
+      { time: '21:00', height: 1.7, period: 7, swell: 1.4 },
+    ]
+  },
+  'silver-beach': {
+    waveHeightM: 0.6,
+    waveHeightFt: 2.0,
+    wavePeriodSec: 12,
+    waveDirection: 'E',
+    waveDirectionDeg: 90,
+    swellHeightM: 0.5,
+    seaTempC: 29.2,
+    ripCurrentRisk: 'Very Low',
+    ripCurrentDescription: 'Calm waters with gradual sandbar incline',
+    surfQuality: 'Calm & Glassy',
+    hourlyTrend: [
+      { time: '00:00', height: 0.5, period: 11, swell: 0.4 },
+      { time: '03:00', height: 0.5, period: 11, swell: 0.4 },
+      { time: '06:00', height: 0.6, period: 12, swell: 0.5 },
+      { time: '09:00', height: 0.6, period: 12, swell: 0.5 },
+      { time: '12:00', height: 0.7, period: 12, swell: 0.5 },
+      { time: '15:00', height: 0.6, period: 11, swell: 0.4 },
+      { time: '18:00', height: 0.5, period: 11, swell: 0.4 },
+      { time: '21:00', height: 0.5, period: 10, swell: 0.4 },
+    ]
+  }
+};
