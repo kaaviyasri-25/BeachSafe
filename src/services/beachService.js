@@ -58,7 +58,7 @@ export async function getBeachById(id) {
 
   const scoring = calculateSafetyScore({ weather, waves, wind, tide, waterQuality, alerts });
   const activities = calculateActivitySuitability({
-    waves, wind, weather, waterQuality, alerts, overallScore: scoring.score
+    waves, wind, weather,tide, waterQuality, alerts, overallScore: scoring.score
   });
   const smartInsight = generateSmartInsight({
     beach, weather, waves, wind, tide, waterQuality, alerts, overallScore: scoring.score

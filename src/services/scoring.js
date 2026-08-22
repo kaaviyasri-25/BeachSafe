@@ -149,7 +149,15 @@ export function getScoreBand(score) {
   }
 }
 
-export function calculateActivitySuitability({ waves, wind, weather, waterQuality, alerts, overallScore }) {
+export function calculateActivitySuitability({
+  waves,
+  wind,
+  weather,
+  tide,
+  waterQuality,
+  alerts,
+  overallScore
+}) {
   const activities = [
     {
       id: 'swimming',
