@@ -1,6 +1,7 @@
 # 🌊 BeachSafe
 
 ### Know the beach. Know the risk. Enjoy safely.
+Prototype:https://drive.google.com/file/d/1k_cVbW8FBDRTq9WlpNQOggrl3a1dIjq9/view?usp=drive_link
 
 BeachSafe is a **Beach Safety and Recreation Suitability Platform** that helps users understand current coastal conditions and make safer decisions before visiting a beach.
 
